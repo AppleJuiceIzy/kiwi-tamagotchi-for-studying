@@ -245,7 +245,7 @@ Boot also prints `[crc] PASS` / `[crc] FAIL` for the mirror CRC-32 self-test.
 
 ---
 
-## 🩺 Troubleshooting
+## Troubleshooting
 
 | Problem | Fix |
 |---|---|
@@ -259,7 +259,7 @@ Boot also prints `[crc] PASS` / `[crc] FAIL` for the mirror CRC-32 self-test.
 
 ---
 
-## 🗂️ Repo layout
+## Repo layout
 
 ```
 ├── src/                  firmware (PlatformIO, Arduino framework)
@@ -275,12 +275,10 @@ Boot also prints `[crc] PASS` / `[crc] FAIL` for the mirror CRC-32 self-test.
 └── platformio.ini
 ```
 
-## 🙏 Credits
+## Credits
 
-- Built by **[Izy](https://izyanali.com)**, an engineer-filmmaker. Follow the build on Instagram and YouTube.
-- Dashboard built with **[Lovable](https://lovable.dev)**. Firmware built in **[Cursor](https://cursor.com)**.
-- <!-- KIWI SPRITE CREDIT: if you have permission, write "Kiwi sprite art by milesartanddesign, used with permission." Otherwise delete this line. -->
-
-## 📄 License
+- Built by **[Izy](https://izyanali.com)** in collaboration with **[Lovable](https://lovable.dev)**
+  
+## License
 
 Code is released under the [MIT License](LICENSE). Art assets you add yourself stay yours; third-party sprite art is not covered by this license.
