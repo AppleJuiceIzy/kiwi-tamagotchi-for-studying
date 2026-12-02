@@ -277,7 +277,7 @@ Boot also prints `[crc] PASS` / `[crc] FAIL` for the mirror CRC-32 self-test.
 
 ## Credits
 
-- Built by **[Izy](https://izyanali.com)** in collaboration with **[Lovable](https://lovable.dev)**
+- Built by **[Izy](https://www.izyanali.com)** in collaboration with **[Lovable](https://lovable.dev)**
   
 ## License
 
